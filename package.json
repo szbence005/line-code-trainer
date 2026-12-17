@@ -1,0 +1,6 @@
+{
+  "name": "line-code-trainer",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "npx serve public", "test": "node --test" }
+}

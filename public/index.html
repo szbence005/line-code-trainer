@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Line Code Trainer</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <nav>
+    <div id="mode" class="group">
+      <button value="draw">Draw signal</button>
+      <button value="read">Read bits</button>
+      <button value="identify">Name code</button>
+    </div>
+    <details>
+      <summary title="Codes in the random pool" aria-label="Codes in the random pool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6 7v7l-4-2v-5z"/></svg></summary>
+      <div id="pool" class="box"></div>
+    </details>
+  </nav>
+  <section class="box">
+    <h1 id="name"></h1>
+    <code id="bits" aria-label="Data bits"></code>
+    <p id="hint" class="muted"></p>
+    <div id="table"></div>
+    <div id="view" class="group" hidden>
+      <button value="mine" title="My answer" aria-label="My answer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8a4 4 0 1 0 8 0 4 4 0 1 0-8 0M4 20c1-8 15-8 16 0"/></svg></button>
+      <button value="both" title="Both" aria-label="Both"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 14l9 5 9-5"/></svg></button>
+      <button value="correct" title="Correct answer" aria-label="Correct answer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg></button>
+    </div>
+    <div class="scroll">
+      <div id="board"></div>
+      <div id="input" class="actions"></div>
+    </div>
+    <div class="actions">
+      <button id="check" class="primary" title="Check answer" aria-label="Check answer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg></button>
+      <button id="clear" title="Clear" aria-label="Clear"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button>
+      <button id="next" title="New task" aria-label="New task"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button>
+    </div>
+    <p id="result" role="status"></p>
+  </section>
+  <section class="box" id="info" hidden></section>
+</main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
